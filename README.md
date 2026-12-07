@@ -1,8 +1,23 @@
-# ASIC Design of Pong Game Utilizing VGA Protocol
+# RTL-to-GDSII ASIC Design of Pong with VGA Controller
 
 A hardware implementation of the classic **Pong** game, designed in Verilog and taken through a complete VLSI flow — from RTL design and verification all the way to a fabrication-ready **GDSII** layout. The game renders to a display over the **VGA protocol** (640×480 @ 60 Hz) and was targeted for a TSMC 180 nm process on a 2×2 mm die.
 
 *Academic / VLSI design course project — University of Utah, ECE (Dec 2024).*
+
+## Engineering results at a glance
+
+| Deliverable | Reported specification |
+|---|---|
+| Graphics output | VGA, 640 × 480 at 60 Hz |
+| RTL | Modular Verilog design and simulation testbenches |
+| Target process | TSMC 180 nm |
+| Layout footprint | 2 × 2 mm |
+| Physical verification | DRC/LVS clean, as reported by the project team |
+| Final design artifact | [GDSII layout](final_chip_design.gds) |
+
+This is a four-person academic team project. Results describe the shared design; individual module ownership is not established by this README. The repository documents a layout prepared for foundry submission, not confirmed fabrication, foundry acceptance or measured silicon performance.
+
+[Verification waveforms and block diagram](Verification_Waveforms.pdf) · [System block diagram](block_diagram.png)
 
 ## Objective
 
@@ -41,6 +56,10 @@ The tapeout flow covered: synthesis to a gate-level netlist with timing/area con
 - `Waveform_SS/` — per-module simulation waveform and transcript screenshots
 - `block_diagram.png` — system block diagram
 - `final_chip_design.gds` — final GDSII chip layout (with metalfill and polyfill)
+
+## Reproduction and scope
+
+The repository preserves RTL, testbenches, waveform evidence and the final layout. Reproducing synthesis and physical implementation requires licensed Cadence tools and the appropriate authorized technology libraries and constraints. The final layout is a course deliverable rather than evidence of a manufactured device. No independently measured silicon timing or power is claimed.
 
 ## Highlights
 
